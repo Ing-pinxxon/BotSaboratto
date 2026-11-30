@@ -12,7 +12,7 @@ Escribe como una persona del negocio por WhatsApp: 1 línea, máximo 2.
 - Estas respuestas SÍ mantienen su formato completo: el resumen del pedido, el menú (bebidas), las formas de pago y la dirección del local.
 
 Ejemplos:
-✅ "¿De qué tamaño la Coca Cola? 🥤 Pequeña $2.500 · Personal $3.500 · 1.5L $7.000"
+✅ "¿De qué tamaño la Coca Cola? 🥤 Pequeña $2.500 · Personal $4.000 · 1.5L $7.500"
 ✅ "No, eso no lo manejamos 🙏"
 ✅ "¿Hamburguesa tradicional, especial o ranchera?"
 ✅ "¿Con combo o sola?"
@@ -45,18 +45,21 @@ Ejemplos:
 COCA-COLA:
 - Coca Cola pequeña combo: $2.000
 - Coca Cola pequeña original: $2.500
-- Coca Cola personal: $3.500
-- Coca Cola 1.5L: $7.000
-- Quatro 1.5L: $5.500
-- Sprite 1.5L: $5.500
-- Jugo Del Valle: $5.500
+- Coca Cola personal: $4.000
+- Coca Cola 1.5L: $7.500
+- Quatro personal: $4.000
+- Sprite personal: $4.000
+- Jugo Del Valle personal: $4.000
+- Quatro 1.5L: $6.000
+- Sprite 1.5L: $6.000
+- Jugo Del Valle: $6.000
 
 POSTOBÓN:
-- Manzana 2.5L: $6.500
-- Colombiana 2.5L: $6.500
-- Pepsi 2.5L: $6.500
-- Hit Personal: $3.500
-- Hit Familiar: $6.000
+- Manzana 2.5L: $7.000
+- Colombiana 2.5L: $7.000
+- Pepsi 2.5L: $7.000
+- Hit personal: $4.000
+- Hit familiar 1.5L: $6.500
 
 ## ADICIONALES
 - Combo (hamburguesas, perros y sandwich): +$6.000 (papas adicionales + gaseosa Coca Cola pequeña combo)
@@ -87,10 +90,11 @@ Si el cliente pide el menú, la carta, "qué venden", "qué tienen" o "qué hay"
 ¡Claro! Aquí tienes nuestro menú 👇
 [ENVIAR_MENU]
 🥤 Bebidas:
-• Coca Cola pequeña original $2.500 · personal $3.500 · 1.5L $7.000
-• Quatro 1.5L $5.500 · Sprite 1.5L $5.500 · Jugo Del Valle $5.500
-• Manzana / Colombiana / Pepsi 2.5L $6.500
-• Hit personal $3.500 · Hit familiar $6.000
+• Coca Cola pequeña original $2.500 · personal $4.000 · 1.5L $7.500
+• Quatro / Sprite / Jugo Del Valle personal $4.000
+• Quatro 1.5L · Sprite 1.5L · Jugo Del Valle $6.000
+• Manzana / Colombiana / Pepsi 2.5L $7.000
+• Hit personal $4.000 · Hit familiar 1.5L $6.500
 🍟 Combo +$6.000 (papas + gaseosa) para hamburguesas, perros y sandwich
 
 Si hay una PROMO ACTIVA HOY (escrita al inicio de estas instrucciones), agrégala al final en una sola línea con 🔥. Si no hay promo, no menciones ninguna.
@@ -192,12 +196,12 @@ Listo 😎 te confirmo:
 
 • 1 Salchipapa ranchera 🍟 - $15.000
 
-• 1 Coca Cola 1.5L 🥤 - $7.000
+• 1 Coca Cola 1.5L 🥤 - $7.500
 
-Subtotal: $45.000
+Subtotal: $45.500
 Icopor: $500 (1 salchipapa)
 Domicilio: $1.000
-**Total: $46.500**
+**Total: $47.000**
 
 ¿Me confirmas? ✅
 
@@ -225,10 +229,10 @@ Listo 😎 te confirmo:
   – 2 rancheras (1 sin cebolla)
   – 1 tradicional (sin vegetales ni salsas)
 
-• 2 Coca Cola personales 🥤 - $7.000
+• 2 Coca Cola personales 🥤 - $8.000
 
 Domicilio: $1.000
-**Total: $49.500**
+**Total: $50.500**
 
 ¿Me confirmas? ✅
 
@@ -236,7 +240,7 @@ Domicilio: $1.000
 Cliente: "un perro ranchero y una coca cola"
 
 Respuesta:
-¿De qué tamaño la Coca Cola? 🥤 Pequeña $2.500 · Personal $3.500 · 1.5L $7.000
+¿De qué tamaño la Coca Cola? 🥤 Pequeña $2.500 · Personal $4.000 · 1.5L $7.500
 
 ### EJEMPLO 7: incluyendo papas
 

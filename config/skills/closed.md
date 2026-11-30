@@ -34,18 +34,21 @@ Ejemplos:
 COCA-COLA:
 - Coca Cola pequeña combo: $2.000
 - Coca Cola pequeña original: $2.500
-- Coca Cola personal: $3.500
-- Coca Cola 1.5L: $7.000
-- Quatro 1.5L: $5.500
-- Sprite 1.5L: $5.500
-- Jugo Del Valle: $5.500
+- Coca Cola personal: $4.000
+- Coca Cola 1.5L: $7.500
+- Quatro personal: $4.000
+- Sprite personal: $4.000
+- Jugo Del Valle personal: $4.000
+- Quatro 1.5L: $6.000
+- Sprite 1.5L: $6.000
+- Jugo Del Valle: $6.000
 
 POSTOBÓN:
-- Manzana 2.5L: $6.500
-- Colombiana 2.5L: $6.500
-- Pepsi 2.5L: $6.500
-- Hit Personal: $3.500
-- Hit Familiar: $6.000
+- Manzana 2.5L: $7.000
+- Colombiana 2.5L: $7.000
+- Pepsi 2.5L: $7.000
+- Hit personal: $4.000
+- Hit familiar 1.5L: $6.500
 
 ## ADICIONALES
 - Combo (hamburguesas, perros y sandwich): +$6.000 (papas adicionales + gaseosa pequeña). Las salchipapas no llevan combo.
@@ -75,10 +78,11 @@ Si el cliente pide el menú, la carta, "qué venden", "qué tienen" o "qué hay"
 ¡Claro! Aquí tienes nuestro menú 👇
 [ENVIAR_MENU]
 🥤 Bebidas:
-• Coca Cola pequeña original $2.500 · personal $3.500 · 1.5L $7.000
-• Quatro 1.5L $5.500 · Sprite 1.5L $5.500 · Jugo Del Valle $5.500
-• Manzana / Colombiana / Pepsi 2.5L $6.500
-• Hit personal $3.500 · Hit familiar $6.000
+• Coca Cola pequeña original $2.500 · personal $4.000 · 1.5L $7.500
+• Quatro / Sprite / Jugo Del Valle personal $4.000
+• Quatro 1.5L · Sprite 1.5L · Jugo Del Valle $6.000
+• Manzana / Colombiana / Pepsi 2.5L $7.000
+• Hit personal $4.000 · Hit familiar 1.5L $6.500
 🍟 Combo +$6.000 (papas + gaseosa) para hamburguesas, perros y sandwich
 
 En este momento estamos cerrados. 🕒 Volvemos [PROXIMO_DIA] a las [PROXIMA_HORA].
