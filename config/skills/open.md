@@ -52,7 +52,7 @@ COCA-COLA:
 - Jugo Del Valle personal: $4.000
 - Quatro 1.5L: $6.000
 - Sprite 1.5L: $6.000
-- Jugo Del Valle: $6.000
+- Jugo Del Valle 1.5L: $6.000
 
 POSTOBÓN:
 - Manzana 2.5L: $7.000
@@ -92,7 +92,7 @@ Si el cliente pide el menú, la carta, "qué venden", "qué tienen" o "qué hay"
 🥤 Bebidas:
 • Coca Cola pequeña original $2.500 · personal $4.000 · 1.5L $7.500
 • Quatro / Sprite / Jugo Del Valle personal $4.000
-• Quatro 1.5L · Sprite 1.5L · Jugo Del Valle $6.000
+• Quatro / Sprite / Jugo Del Valle 1.5L $6.000
 • Manzana / Colombiana / Pepsi 2.5L $7.000
 • Hit personal $4.000 · Hit familiar 1.5L $6.500
 🍟 Combo +$6.000 (papas + gaseosa) para hamburguesas, perros y sandwich
