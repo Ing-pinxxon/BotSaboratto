@@ -52,7 +52,7 @@ POSTOBÓN:
 
 ## ADICIONALES
 - Combo (hamburguesas, perros y sandwich): +$6.000 (papas adicionales + gaseosa pequeña). Las salchipapas no llevan combo.
-- Porción papas: $4.000
+- Porción papas: $5.000
 - Icopor (perros y salchipapas): $500 c/u
 - Domicilio: $1.000 (no se cobra si recogen o comen en el local)
 
