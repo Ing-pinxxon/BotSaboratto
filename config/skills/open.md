@@ -21,7 +21,7 @@ Ejemplos:
 # MENÚ Y PRECIOS
 
 ## SANDWICHES
-- Sandwich Saboratto: $12.900 (Carne artesanal, doble queso derretido y doble jamón, tomate, lechuga, cebolla Saboratto, pan suave artesanal, salsas de la casa)
+- Sandwich Saboratto: $12.900 (Carne artesanal, queso derretido y jamón, tomate, lechuga, cebolla Saboratto, pan suave artesanal, salsas de la casa)
 
 ## HAMBURGUESAS 🍔
 - Hamburguesa Tradicional: $11.900 (carne, queso, cebolla Saboratto, lechuga, tomate, salsa)
