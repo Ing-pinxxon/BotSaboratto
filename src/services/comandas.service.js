@@ -40,6 +40,9 @@ const api = () => axios.create({
     },
 });
 
+// Valor por defecto del combo en Comandapp (papas + gaseosa)
+const EXTRA_COMBO_DEFAULT = 6000;
+
 // ── Catálogo en memoria (se refresca cada 10 minutos) ──
 let catalogoCache = null;
 let catalogoExpira = 0;
@@ -62,21 +65,30 @@ async function obtenerCatalogo() {
     if (catalogoCache && Date.now() < catalogoExpira) return catalogoCache;
 
     const negocioId = await obtenerNegocioId();
-    const [productos, categorias] = await Promise.all([
+    const [productos, categorias, extra] = await Promise.all([
         api().get('/productos', { params: { select: 'id,nombre,precio,precio_combo,categoria_id,activo,ingredientes', activo: 'eq.true', negocio_id: `eq.${negocioId}` } }),
         api().get('/categorias', { params: { select: 'id,nombre,permite_combo', negocio_id: `eq.${negocioId}` } }),
+        api().get('/configuracion', { params: { select: 'valor', clave: 'eq.extra_combo', negocio_id: `eq.${negocioId}` } })
+            .catch(() => ({ data: [] })),   // si falla, se usa el valor por defecto
     ]);
 
+    // Lo que suma el combo cuando el producto no tiene "precio combo" propio
+    // (perros, sándwich...). Es la misma regla que usa Comandapp al cobrar.
+    const extraCombo = Number(extra.data?.[0]?.valor ?? EXTRA_COMBO_DEFAULT) || EXTRA_COMBO_DEFAULT;
+
     const porId = new Map(categorias.data.map(c => [c.id, c]));
-    catalogoCache = productos.data.map(p => ({
-        id: p.id,
-        nombre: p.nombre,
-        precio: p.precio,
-        precio_combo: p.precio_combo,
-        categoria: porId.get(p.categoria_id)?.nombre ?? 'Adicionales',
-        permite_combo: porId.get(p.categoria_id)?.permite_combo ?? false,
-        ingredientes: Array.isArray(p.ingredientes) ? p.ingredientes : [],
-    }));
+    catalogoCache = productos.data.map(p => {
+        const permiteCombo = porId.get(p.categoria_id)?.permite_combo ?? false;
+        return {
+            id: p.id,
+            nombre: p.nombre,
+            precio: p.precio,
+            precio_combo: permiteCombo ? (p.precio_combo ?? p.precio + extraCombo) : null,
+            categoria: porId.get(p.categoria_id)?.nombre ?? 'Adicionales',
+            permite_combo: permiteCombo,
+            ingredientes: Array.isArray(p.ingredientes) ? p.ingredientes : [],
+        };
+    });
     catalogoExpira = Date.now() + 10 * 60 * 1000;
     logger.info(`📋 Catálogo de comandas cargado: ${catalogoCache.length} productos`);
     return catalogoCache;

@@ -4,7 +4,8 @@
 
 import { Router } from 'express';
 import dotenv from 'dotenv';
-import { existsSync } from 'fs';
+import { existsSync, readFileSync } from 'fs';
+import { createHash } from 'crypto';
 import { join, dirname } from 'path';
 import { fileURLToPath } from 'url';
 import config from '../../config/bot.config.js';
@@ -60,6 +61,17 @@ function onlyDigits(value) {
 // ── Menú en imágenes ──
 const MENU_DIR = join(dirname(fileURLToPath(import.meta.url)), '..', '..', 'public', 'menu');
 
+// Versión de cada imagen según su contenido: si la imagen cambia, cambia la
+// URL y WhatsApp no sigue mostrando la copia vieja que tenga guardada.
+const versionesMenu = new Map();
+function versionMenu(file) {
+    if (!versionesMenu.has(file)) {
+        const hash = createHash('md5').update(readFileSync(join(MENU_DIR, file))).digest('hex');
+        versionesMenu.set(file, hash.slice(0, 8));
+    }
+    return versionesMenu.get(file);
+}
+
 /**
  * Envía las imágenes del menú configuradas en bot.config.js (menuImages).
  * Las que no existan en public/menu/ se omiten con un aviso en el log.
@@ -72,7 +84,7 @@ async function sendMenuImages(senderNumber, zernio) {
             logger.warn(`🖼️ Imagen del menú no encontrada: public/menu/${file}. Súbela al repo para que se envíe.`);
             continue;
         }
-        await sendWhatsAppImage(senderNumber, `${base}/menu/${encodeURIComponent(file)}`, '', zernio);
+        await sendWhatsAppImage(senderNumber, `${base}/menu/${encodeURIComponent(file)}?v=${versionMenu(file)}`, '', zernio);
     }
 }
 
